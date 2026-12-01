@@ -123,7 +123,7 @@ export default function LagTimeplan() {
   return (
     <section id="Timeplan">
     <main className="maxwidth px-6 py-12 md:px-32">
-      <h1 className="mb-8 text-3xl font-bold">Timeplan for karrieredagen</h1>
+      <h1 className="mb-8 text-3xl font-bold">Timeplan for karrieredagen 2026</h1>
 
 
       <section className="space-y-4">

@@ -19,7 +19,7 @@ export default function SectionCompanies() {
         <CompanyGrid companies={participatingCompanies} />
 
         <h2 className="text-2xl font-bold text-left">
-          Startups som deltok på fjordårets karrieredag
+          Startups som deltok på fjorårets karrieredag
         </h2>
 
         <CompanyGrid companies={participatingStartups} />
