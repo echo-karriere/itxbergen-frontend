@@ -20,21 +20,21 @@ export default function PageHeader() {
 
           <p>{" "}
             <span className="text-IXBPurple font-bold">
-              17.september 2026 i Grieghallen!
+              Dato kommer snart!
             </span>
           </p>
 
           <p className="text-base">
-            Karrieredagen i 2025 ble en suksess! Den ble avholdt den 18.
+            Karrieredagen i 2026 ble en suksess! Den ble avholdt den 17.
             september i Grieghallen. Vi har allerede startet planleggingen av
-            karrieredagen 2026!
+            karrieredagen 2027!
           </p>
 
           <ul className="list-disc">
-            På denne siden vil du finne ressurser til neste karrieredag, som:
+            På denne siden vil du finne ressurser til hvordan forrige karrieredag så ut:
             <div className="pl-5 space-y-2 pt-3">
               <li>Timeplan</li>
-              <li>Standkart og bedrifter som deltar</li>
+              <li>Bedrifter som deltok</li>
               <li>Workshops</li>
               <li>Konseptpresentasjoner</li>
               <li>Ekstra informasjon</li>
