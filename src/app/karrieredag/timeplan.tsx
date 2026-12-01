@@ -37,21 +37,18 @@ const hendelser_KD: Timeplan[] = [
     tid: "12:30 - 13:30",
     sted: "Troldtog",
     beskrivelse: "Workshop med Norges Bank.",
-    link: "https://luma.com/hjmdzy85"
   },
     {
     navn: "AI på scenen",
     tid: "14:15 - 15:00",
     sted: "Klokkeklang/småtroll",
     beskrivelse: "Se hvordan Erik Nymo Bohne effektiviserer arbeidshverdagen til Alf Gunnar Andersen med smarte AI-løsninger i en live workshop.",
-    link: "https://luma.com/5guztu5r"
 },
   {
     navn: "CV-workshop med Kantega",
     tid: "15:00 - 16:00",
     sted: "Troldtog",
-    beskrivelse: "Kantega deler sine erfaringer om hvordan du kan løfte frem det unike med nettopp deg på CV-en din",
-    link: "https://luma.com/2bcychc8"
+    beskrivelse: "Kantega deler sine erfaringer om hvordan du kan løfte frem det unike med nettopp deg på CV-en din"
   },
 ];
 
